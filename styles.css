@@ -1,0 +1,157 @@
+/* ===========================
+   Base Styles
+=========================== */
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --accent: #000000;
+  --muted: #555555;
+  --radius: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+h1, h2, h3 {
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: var(--muted);
+}
+
+/* ===========================
+   Buttons
+=========================== */
+/* Base Button Style */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+}
+
+/* Primary Button Style */
+.btn-primary {
+  background: var(--primary-color);
+  color: var(--light-color);
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn-primary:hover {
+  background: var(--accent-color);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#case-study {
+  margin-top: 4rem;
+  padding: 2rem 0;
+  border-top: 2px solid #eee;
+}
+
+#case-study h2 {
+  margin-bottom: 1rem;
+}
+
+#case-study h3 {
+  margin-top: 2rem;
+  color: var(--accent, #000);
+}
+
+/* ===========================
+   Prototype Gallery
+=========================== */
+.prototype-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+
+.prototype-gallery figure {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.prototype-gallery img {
+  width: 80%;
+  max-width: 300px;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  display: block;
+}
+
+
+.prototype-gallery figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===========================
+   Case Study Enhancements
+=========================== */
+.project-details ul,
+#case-study ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+  list-style-type: disc;
+}
+
+#case-study ol {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+#case-study .feature {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border-left: 4px solid var(--accent);
+  background: #f9f9f9;
+  border-radius: var(--radius);
+}
+
+#case-study .feature h4 {
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
